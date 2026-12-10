@@ -1,0 +1,7 @@
+date,run,sensor_setpoint,phase,t_start_min,t_end_min,co2_start_ppm,co2_end_ppm,delta_ppm,light_state,fan_state,source
+18/5/2025,with_automation,500 ppm fan threshold,photosynthetic uptake,0,60,550.75,213.47,337.28,ON (dark chamber),auto (>500 ppm),report tables 4.2-4.3 & fig 4.13
+18/5/2025,without_automation,none,respiratory surge,0,40,551,2205,1654,OFF,OFF,report fig 4.13 discussion
+18/5/2025,without_automation,none,biological tipping point,56,60,729,4022,3293,OFF,OFF,report fig 4.13 discussion
+18/5/2025,efficiency_chart,500 ppm fan threshold,removal (with automation),0,60,550.75,214.39,336.36,ON,auto,report fig 4.14 label
+18/5/2025 18:02,with_automation,500 ppm fan threshold,first-minute sample,,,"549.83 / 559.71 / 576.80 / 523.71 / 531.39",,,ON,ON,report table 4.2
+18/5/2025 19:01,with_automation,500 ppm fan threshold,last-minute sample,,,"199.93 / 218.62 / 209.14 / 248.32 / 204.50 / 213.47",,,ON,OFF,report tables 4.3 & 4.5
